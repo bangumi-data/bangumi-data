@@ -33,6 +33,18 @@
       {
         "site": "anibt",
         "id": "640765"
+      },
+      {
+        "site": "abema",
+        "id": "283-39",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "unext",
+        "id": "SID0323249",
+        "begin": "2026-11-06T23:30:00.000Z",
+        "broadcast": "R/2026-11-06T23:30:00.000Z/P7D"
       }
     ]
   },
@@ -46,8 +58,8 @@
     "type": "web",
     "lang": "ja",
     "officialSite": "https://demonscrest-anime.com/",
-    "begin": "2026-11-05T16:00:00.000Z",
-    "broadcast": "R/2026-11-05T16:00:00.000Z/P7D",
+    "begin": "2026-11-05T12:00:00.000Z",
+    "broadcast": "R/2026-11-05T12:00:00.000Z/P7D",
     "end": "",
     "comment": "",
     "sites": [
@@ -109,6 +121,52 @@
       {
         "site": "anibt",
         "id": "502499"
+      }
+    ]
+  },
+  {
+    "title": "フールナイト",
+    "titleTranslate": {
+      "zh-Hans": [
+        "愚者之夜"
+      ],
+      "zh-Hant": [
+        "愚者之夜"
+      ]
+    },
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "https://foolnight.com",
+    "begin": "2026-11-25T16:00:00.000Z",
+    "broadcast": "",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "661692"
+      },
+      {
+        "site": "netflix",
+        "id": "81991076",
+        "begin": "2026-11-26T00:00:00.000Z",
+        "broadcast": "R/2026-11-26T00:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "64459"
+      },
+      {
+        "site": "aniList",
+        "id": "213457"
+      },
+      {
+        "site": "anidb",
+        "id": "20121"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/326247"
       }
     ]
   }
