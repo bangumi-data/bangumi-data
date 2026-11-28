@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 
 jobs:
@@ -47,7 +47,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@04702edda442b2e678b25b537cec683a1493fcb9 # v7.1.0
         with:
           commit_message: Update end date
-          branch: ${{ steps.branch-name.outputs.result }}
+          branch: ${{ env.BRANCH_NAME }}
 
       - name: Create pull request
         if: steps.commit-changes.outputs.changes_detected == 'true'
