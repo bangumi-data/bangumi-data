@@ -398,5 +398,44 @@
         "broadcast": ""
       }
     ]
+  },
+  {
+    "title": "映画 おでかけ子ザメ とかいのおともだち",
+    "titleTranslate": {
+      "zh-Hans": [
+        "电影 小鲨鱼去郊游"
+      ]
+    },
+    "type": "movie",
+    "lang": "ja",
+    "officialSite": "https://odekake-kozame.com/cinema/",
+    "begin": "2025-08-21T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2025-08-21T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "494044"
+      },
+      {
+        "site": "danime",
+        "id": "29389",
+        "begin": "2026-11-15T12:00:00.000Z",
+        "broadcast": "R/2026-11-15T12:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0325002",
+        "begin": "2026-11-15T12:00:00.000Z",
+        "broadcast": "R/2026-11-15T12:00:00.000Z/P7D"
+      },
+      {
+        "site": "abema",
+        "id": "25-342",
+        "begin": "",
+        "broadcast": ""
+      }
+    ]
   }
 ]
