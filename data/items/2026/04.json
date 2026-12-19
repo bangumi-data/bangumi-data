@@ -1481,6 +1481,12 @@
       {
         "site": "dmhy",
         "id": "霧尾粉絲後援會"
+      },
+      {
+        "site": "netflix",
+        "id": "83143766",
+        "begin": "2026-12-02T16:00:00.000Z",
+        "broadcast": "R/2026-12-02T16:00:00.000Z/P7D"
       }
     ]
   },
@@ -1653,7 +1659,8 @@
       },
       {
         "site": "muse_hk",
-        "id": "PLuxqoToY7UchZ2QzsPQN831Kzq4Ck5mup",
+        "id": "PLNcOPw2zFGIk",
+        "url": "https://www.youtube.com/show/VLPLNcOPw2zFGIk?season=4&sbp=CgE0GgBAAUoNUFNmeU4zc2FTTXNnZw%253D%253D",
         "begin": "2026-04-05T09:00:06.000Z",
         "broadcast": "R/2026-04-05T09:00:06.000Z/P7D"
       },
@@ -3044,6 +3051,12 @@
       {
         "site": "dmhy",
         "id": "婚姻劇毒"
+      },
+      {
+        "site": "muse_hk",
+        "id": "PLNdRGn9V_wbM",
+        "begin": "2026-12-02T13:00:10.000Z",
+        "broadcast": "R/2026-12-02T13:00:10.000Z/P7D"
       }
     ]
   },
@@ -3806,6 +3819,12 @@
       {
         "site": "dmhy",
         "id": "黑貓 魔女 教室"
+      },
+      {
+        "site": "netflix",
+        "id": "82811196",
+        "begin": "2026-12-16T00:00:00.000Z",
+        "broadcast": "R/2026-12-16T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -6054,6 +6073,12 @@
       {
         "site": "dmhy",
         "id": "杖與劍的魔劍譚"
+      },
+      {
+        "site": "muse_hk",
+        "id": "PLuxqoToY7UciYddq_6KTqjKICb9r_kE95",
+        "begin": "2026-12-11T13:00:09.000Z",
+        "broadcast": "R/2026-12-11T13:00:09.000Z/P7D"
       }
     ]
   },
@@ -8156,6 +8181,55 @@
       {
         "site": "anibt",
         "id": "544816"
+      }
+    ]
+  },
+  {
+    "title": "名探偵コナン ハイウェイの堕天使",
+    "titleTranslate": {
+      "zh-Hans": [
+        "名侦探柯南 高速公路的堕天使",
+        "名侦探柯南 M29"
+      ],
+      "en": [
+        "Detective Conan: Fallen Angel of the Highway"
+      ]
+    },
+    "type": "movie",
+    "lang": "ja",
+    "officialSite": "https://www.conan-movie.jp/2026/",
+    "begin": "2026-04-09T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2026-04-09T17:49:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "581920"
+      },
+      {
+        "site": "mikan",
+        "id": "4131"
+      },
+      {
+        "site": "mal",
+        "id": "62387"
+      },
+      {
+        "site": "anidb",
+        "id": "19551"
+      },
+      {
+        "site": "aniList",
+        "id": "198369"
+      },
+      {
+        "site": "tmdb",
+        "id": "movie/1545621"
+      },
+      {
+        "site": "anibt",
+        "id": "581920"
       }
     ]
   }

@@ -319,6 +319,18 @@
         "broadcast": ""
       },
       {
+        "site": "mal",
+        "id": "50855"
+      },
+      {
+        "site": "anidb",
+        "id": "17141"
+      },
+      {
+        "site": "aniList",
+        "id": "144779"
+      },
+      {
         "site": "tmdb",
         "id": "movie/1638697"
       },
@@ -505,6 +517,18 @@
       {
         "site": "anibt",
         "id": "515869"
+      },
+      {
+        "site": "danime",
+        "id": "29455",
+        "begin": "2026-12-12T15:00:00.000Z",
+        "broadcast": "R/2026-12-12T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0329051",
+        "begin": "2026-12-12T15:00:00.000Z",
+        "broadcast": "R/2026-12-12T15:00:00.000Z/P7D"
       }
     ]
   },
@@ -598,6 +622,18 @@
       {
         "site": "anibt",
         "id": "578766"
+      },
+      {
+        "site": "nicovideo",
+        "id": "gintama_movie2026",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "unext",
+        "id": "SID0325399",
+        "begin": "2026-11-29T15:00:00.000Z",
+        "broadcast": "R/2026-11-29T15:00:00.000Z/P7D"
       }
     ]
   },
@@ -623,8 +659,8 @@
       {
         "site": "unext",
         "id": "SID0251575",
-        "begin": "",
-        "broadcast": ""
+        "begin": "2026-02-04T16:50:00.000Z",
+        "broadcast": "R/2026-02-04T16:50:00.000Z/P7D"
       },
       {
         "site": "nicovideo",

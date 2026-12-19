@@ -52,6 +52,12 @@
       {
         "site": "aniList",
         "id": "371"
+      },
+      {
+        "site": "danime",
+        "id": "29391",
+        "begin": "2026-12-04T15:00:00.000Z",
+        "broadcast": "R/2026-12-04T15:00:00.000Z/P7D"
       }
     ]
   },
@@ -236,6 +242,49 @@
       {
         "site": "aniList",
         "id": "5647"
+      }
+    ]
+  },
+  {
+    "title": "CLOVER",
+    "titleTranslate": {
+      "zh-Hans": [
+        "三叶草"
+      ]
+    },
+    "type": "movie",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "1999-08-20T16:00:00.000Z",
+    "broadcast": "",
+    "end": "1999-08-20T16:06:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "18575"
+      },
+      {
+        "site": "danime",
+        "id": "29392",
+        "begin": "2026-12-04T15:00:00.000Z",
+        "broadcast": "R/2026-12-04T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "1890"
+      },
+      {
+        "site": "aniList",
+        "id": "1890"
+      },
+      {
+        "site": "anidb",
+        "id": "2893"
+      },
+      {
+        "site": "tmdb",
+        "id": "movie/404508"
       }
     ]
   }

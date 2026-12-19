@@ -1707,16 +1707,17 @@
       },
       {
         "site": "ani_one",
-        "id": "PLC18xlbCdwtRBg1e_l8hZxxGPIT9V-jcL",
-        "begin": "",
-        "broadcast": "",
-        "comment": "粵語: PLC18xlbCdwtRcbK3pibnul-yjKhHz-rP2"
+        "id": "PLGKGDxP5MEOY",
+        "begin": "2026-12-11T10:00:07.000Z",
+        "broadcast": "R/2026-12-11T10:00:07.000Z/P7D",
+        "comment": "Ultra: PLC18xlbCdwtRBg1e_l8hZxxGPIT9V-jcL, 粵語: PLC18xlbCdwtRcbK3pibnul-yjKhHz-rP2"
       },
       {
         "site": "ani_one_asia",
-        "id": "PLxSscENEp7JjBFTyOmpLiobwouSY2fCJM",
-        "begin": "",
-        "broadcast": ""
+        "id": "PLUBFmQtOe-Bg",
+        "begin": "2026-12-11T10:00:07.000Z",
+        "broadcast": "R/2026-12-11T10:00:07.000Z/P7D",
+        "comment": "Ultra: PLxSscENEp7JjBFTyOmpLiobwouSY2fCJM"
       },
       {
         "site": "bangumi_moe",
@@ -2703,11 +2704,10 @@
       },
       {
         "site": "ani_one",
-        "id": "PLH_WxmyAaiD4",
-        "url": "https://www.youtube.com/show/VLPLH_WxmyAaiD4?season=1&sbp=CgExGgBAAUoNUFNlSWxzaWYxZHJ6cw%253D%253D",
+        "id": "PLG373n3W-VTI",
         "begin": "2026-02-26T04:00:07.000Z",
         "broadcast": "R/2026-02-26T04:00:07.000Z/P7D",
-        "comment": "會員限定: PLC18xlbCdwtTblQr7CwyeQDBNUTvjtB3H"
+        "comment": "會員限定: https://www.youtube.com/show/VLPLH_WxmyAaiD4?season=1&sbp=CgExGgBAAUoNUFNlSWxzaWYxZHJ6cw%253D%253D"
       },
       {
         "site": "viu",
@@ -2730,10 +2730,10 @@
       },
       {
         "site": "ani_one_asia",
-        "id": "PLOG2iuz68qDk",
-        "url": "https://www.youtube.com/show/VLPLOG2iuz68qDk?season=1&sbp=CgExGgBAAUoNUFNSaVNxbU50M0ZnWQ%253D%253D",
-        "begin": "",
-        "broadcast": ""
+        "id": "PLZr2Bu2fwVK8",
+        "begin": "2026-12-10T12:00:11.000Z",
+        "broadcast": "R/2026-12-10T12:00:11.000Z/P7D",
+        "comment": "Ultra: https://www.youtube.com/show/VLPLOG2iuz68qDk?season=1&sbp=CgExGgBAAUoNUFNSaVNxbU50M0ZnWQ%253D%253D"
       },
       {
         "site": "danime",
@@ -7561,6 +7561,10 @@
         "id": "29407",
         "begin": "2026-11-06T15:00:00.000Z",
         "broadcast": "R/2026-11-06T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "anibt",
+        "id": "442114"
       }
     ]
   },
