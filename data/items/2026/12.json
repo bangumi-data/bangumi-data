@@ -9,6 +9,61 @@
     "broadcast": "R/2026-12-02T14:10:00.000Z/P7D",
     "end": "",
     "comment": "",
-    "sites": []
+    "sites": [
+      {
+        "site": "abema",
+        "id": "871-684",
+        "begin": "",
+        "broadcast": ""
+      }
+    ]
+  },
+  {
+    "title": "業物語 かれんオウガ",
+    "titleTranslate": {
+      "zh-Hans": [
+        "物语系列 外传季&怪物季：业物语 火怜逢我"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.monogatari-series.com/oms/",
+    "begin": "2026-12-31T12:00:00.000Z",
+    "broadcast": "R/2026-12-31T12:00:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "567936"
+      }
+    ]
+  },
+  {
+    "title": "スピリットサークル",
+    "titleTranslate": {
+      "zh-Hans": [
+        "魂环"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.spiritcircle.jp/",
+    "begin": "2026-12-27T09:00:00.000Z",
+    "broadcast": "R/2026-12-27T09:00:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "718694"
+      },
+      {
+        "site": "unext",
+        "id": "SID0328188",
+        "begin": "",
+        "broadcast": ""
+      }
+    ]
   }
 ]

@@ -445,6 +445,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "舞-乙HiME"
+      ],
+      "zh-Hant": [
+        "舞-乙HiME"
       ]
     },
     "type": "tv",
@@ -489,6 +492,12 @@
       {
         "site": "aniList",
         "id": "99"
+      },
+      {
+        "site": "gamer",
+        "id": "426",
+        "begin": "2026-12-01T04:00:00.000Z",
+        "broadcast": "R/2026-12-01T04:00:00.000Z/P7D"
       }
     ]
   },
@@ -859,8 +868,8 @@
       {
         "site": "gamer",
         "id": "193",
-        "begin": "",
-        "broadcast": ""
+        "begin": "2025-02-27T04:00:00.000Z",
+        "broadcast": "R/2025-02-27T04:00:00.000Z/P7D"
       },
       {
         "site": "tmdb",
@@ -1035,6 +1044,12 @@
       {
         "site": "prime",
         "id": "B0B8Q8KG92",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "abema",
+        "id": "171-9",
         "begin": "",
         "broadcast": ""
       }

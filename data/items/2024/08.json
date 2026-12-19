@@ -203,6 +203,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "纪念花园"
+      ],
+      "zh-Hant": [
+        "記憶花園"
       ]
     },
     "type": "web",
@@ -244,6 +247,12 @@
       {
         "site": "aniList",
         "id": "151017"
+      },
+      {
+        "site": "gamer",
+        "id": "125077",
+        "begin": "2026-11-30T04:00:00.000Z",
+        "broadcast": "R/2026-11-30T04:00:00.000Z/P7D"
       }
     ]
   },

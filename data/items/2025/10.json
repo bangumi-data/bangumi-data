@@ -506,8 +506,8 @@
       {
         "site": "netflix",
         "id": "81171925",
-        "begin": "",
-        "broadcast": ""
+        "begin": "2025-10-04T15:55:00.000Z",
+        "broadcast": "R/2025-10-04T15:55:00.000Z/P7D"
       },
       {
         "site": "bangumi_moe",
@@ -3511,6 +3511,12 @@
         "id": "29362",
         "begin": "2026-10-19T10:00:00.000Z",
         "broadcast": "R/2026-10-19T10:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0325686",
+        "begin": "2026-12-01T03:00:00.000Z",
+        "broadcast": "R/2026-12-01T03:00:00.000Z/P7D"
       }
     ]
   },
@@ -4669,7 +4675,7 @@
         "魔法藥水救救我"
       ],
       "en": [
-        "I Saved Myself with a Potion!: Life in Another World "
+        "I Saved Myself with a Potion!: Life in Another World"
       ]
     },
     "type": "tv",
@@ -4769,6 +4775,12 @@
       {
         "site": "dmhy",
         "id": "魔法藥水救救我"
+      },
+      {
+        "site": "netflix",
+        "id": "83143829",
+        "begin": "2026-12-10T00:00:00.000Z",
+        "broadcast": "R/2026-12-10T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -7638,6 +7650,10 @@
       {
         "site": "tmdb",
         "id": "movie/1294972"
+      },
+      {
+        "site": "anibt",
+        "id": "496081"
       }
     ]
   }
