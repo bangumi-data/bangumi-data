@@ -799,6 +799,12 @@
       {
         "site": "aniList",
         "id": "555"
+      },
+      {
+        "site": "danime",
+        "id": "29403",
+        "begin": "2026-12-24T15:00:00.000Z",
+        "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
       }
     ]
   },
@@ -1282,6 +1288,49 @@
       {
         "site": "anidb",
         "id": "7757"
+      }
+    ]
+  },
+  {
+    "title": "鋼鉄天使くるみ零",
+    "titleTranslate": {
+      "zh-Hans": [
+        "钢铁天使胡桃零"
+      ]
+    },
+    "type": "ova",
+    "lang": "ja",
+    "officialSite": "http://www.pc-moe.com/?fof=Y",
+    "begin": "2001-04-17T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2001-06-19T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "19524"
+      },
+      {
+        "site": "danime",
+        "id": "29404",
+        "begin": "2026-12-24T15:00:00.000Z",
+        "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "556"
+      },
+      {
+        "site": "anidb",
+        "id": "38"
+      },
+      {
+        "site": "aniList",
+        "id": "556"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/34751"
       }
     ]
   }

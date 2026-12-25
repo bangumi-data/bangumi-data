@@ -36,6 +36,28 @@
       {
         "site": "bangumi",
         "id": "567936"
+      },
+      {
+        "site": "nicovideo",
+        "id": "monogatari-karenogre",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "mal",
+        "id": "61968"
+      },
+      {
+        "site": "anidb",
+        "id": "19436"
+      },
+      {
+        "site": "aniList",
+        "id": "195448"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/46195/season/5/episode/15"
       }
     ]
   },
@@ -63,6 +85,80 @@
         "id": "SID0328188",
         "begin": "",
         "broadcast": ""
+      },
+      {
+        "site": "nicovideo",
+        "id": "spiritcircle",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "abema",
+        "id": "675-15",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "mal",
+        "id": "65323"
+      },
+      {
+        "site": "anidb",
+        "id": "20521"
+      },
+      {
+        "site": "aniList",
+        "id": "219548"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/341099"
+      }
+    ]
+  },
+  {
+    "title": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
+    "titleTranslate": {
+      "zh-Hans": [
+        "迪士尼 扭曲仙境 EPISODE of SAVANACLAW"
+      ],
+      "zh-Hant": [
+        "迪士尼扭曲仙境：動畫版 - 莽原之爪篇"
+      ]
+    },
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "2026-12-23T08:00:00.000Z",
+    "broadcast": "R/2026-12-23T08:00:00.000Z/P7D",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "524988"
+      },
+      {
+        "site": "disneyplus",
+        "id": "f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "mal",
+        "id": "60348"
+      },
+      {
+        "site": "anidb",
+        "id": "19215"
+      },
+      {
+        "site": "aniList",
+        "id": "202282"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/342075"
       }
     ]
   }

@@ -113,5 +113,48 @@
         "id": "movie/42070"
       }
     ]
+  },
+  {
+    "title": "修羅之介斬魔剣 死鎌紋の男",
+    "titleTranslate": {
+      "zh-Hans": [
+        "修罗之介斩魔剑 死镰纹之男"
+      ]
+    },
+    "type": "ova",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "1990-12-27T16:00:00.000Z",
+    "broadcast": "",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "53676"
+      },
+      {
+        "site": "danime",
+        "id": "29354",
+        "begin": "2026-11-06T15:00:00.000Z",
+        "broadcast": "R/2026-11-06T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "1451"
+      },
+      {
+        "site": "aniList",
+        "id": "1451"
+      },
+      {
+        "site": "anidb",
+        "id": "1262"
+      },
+      {
+        "site": "tmdb",
+        "id": "movie/68922"
+      }
+    ]
   }
 ]

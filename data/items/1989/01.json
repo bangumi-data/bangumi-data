@@ -99,5 +99,48 @@
         "id": "20075"
       }
     ]
+  },
+  {
+    "title": "MIDNIGHT EYE ゴクウ",
+    "titleTranslate": {
+      "zh-Hans": [
+        "午夜之眼"
+      ]
+    },
+    "type": "ova",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "1989-01-26T16:00:00.000Z",
+    "broadcast": "",
+    "end": "1989-12-21T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "35095"
+      },
+      {
+        "site": "danime",
+        "id": "29357",
+        "begin": "2026-11-20T15:00:00.000Z",
+        "broadcast": "R/2026-11-20T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "1879"
+      },
+      {
+        "site": "aniList",
+        "id": "1879"
+      },
+      {
+        "site": "anidb",
+        "id": "1507"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/45471"
+      }
+    ]
   }
 ]

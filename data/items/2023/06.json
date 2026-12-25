@@ -551,6 +551,12 @@
       {
         "site": "aniList",
         "id": "154967"
+      },
+      {
+        "site": "disneyplus",
+        "id": "ef1f6dca-3c58-4423-8417-c23a78035cbf",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -847,6 +853,33 @@
       {
         "site": "aniList",
         "id": "148149"
+      }
+    ]
+  },
+  {
+    "title": "镖人",
+    "titleTranslate": {
+      "en": [
+        "Blades of the Guardians"
+      ]
+    },
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "2023-05-31T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2023-08-16T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "311673"
+      },
+      {
+        "site": "abema",
+        "id": "218-942",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   }

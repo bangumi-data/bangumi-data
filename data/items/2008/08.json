@@ -47,6 +47,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "精灵宝可梦：皮卡丘冰之大冒险"
+      ],
+      "en": [
+        "Pikachu's Great Ice Adventure"
       ]
     },
     "type": "movie",
@@ -80,6 +83,12 @@
       {
         "site": "aniList",
         "id": "8709"
+      },
+      {
+        "site": "disneyplus",
+        "id": "2c9bd8a2-0b28-4332-b264-1e99915a5d67",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -256,6 +265,12 @@
       {
         "site": "abema",
         "id": "26-36",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "b712a7d3-5581-4f92-992d-70319360cb95",
         "begin": "",
         "broadcast": ""
       }

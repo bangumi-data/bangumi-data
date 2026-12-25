@@ -3356,6 +3356,12 @@
       {
         "site": "aniList",
         "id": "15177"
+      },
+      {
+        "site": "disneyplus",
+        "id": "f66dd877-7568-4410-8264-18b98462e13e",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -3389,6 +3395,45 @@
       {
         "site": "tmdb",
         "id": "movie/141141"
+      }
+    ]
+  },
+  {
+    "title": "一発必中!! デバンダー",
+    "titleTranslate": {
+      "zh-Hans": [
+        "一发必中!! Devander"
+      ]
+    },
+    "type": "ova",
+    "lang": "ja",
+    "officialSite": "",
+    "begin": "2012-10-18T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2012-10-18T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "50686"
+      },
+      {
+        "site": "danime",
+        "id": "29525",
+        "begin": "2026-12-24T15:00:00.000Z",
+        "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "13693"
+      },
+      {
+        "site": "anidb",
+        "id": "9082"
+      },
+      {
+        "site": "aniList",
+        "id": "13693"
       }
     ]
   }

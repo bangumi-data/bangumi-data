@@ -80,6 +80,12 @@
       {
         "site": "aniList",
         "id": "31"
+      },
+      {
+        "site": "disneyplus",
+        "id": "c9e83859-cf35-4ae9-a8e4-b99a4f29b7ee",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -228,6 +234,10 @@
     "titleTranslate": {
       "zh-Hans": [
         "哆啦A梦：大雄和发条都市"
+      ],
+      "zh-Hant": [
+        "電影 哆啦A夢 大雄的發條城歷險記",
+        "電影 多啦A夢：上鏈都市歷險記"
       ]
     },
     "type": "movie",
@@ -273,6 +283,12 @@
       {
         "site": "anidb",
         "id": "6584"
+      },
+      {
+        "site": "gamer",
+        "id": "32243",
+        "begin": "2026-12-22T04:00:00.000Z",
+        "broadcast": "R/2026-12-22T04:00:00.000Z/P7D"
       }
     ]
   },
