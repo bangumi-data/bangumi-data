@@ -58,7 +58,7 @@
       },
       {
         "site": "disneyplus",
-        "id": "5H7vwzNyhkdU",
+        "id": "9981a104-84ef-4a99-9483-dc607edcd19f",
         "begin": "",
         "broadcast": ""
       },
@@ -460,6 +460,46 @@
       {
         "site": "tmdb",
         "id": "movie/1395140"
+      }
+    ]
+  },
+  {
+    "title": "ロード・オブ・ミステリーズ -謎めきの主-",
+    "titleTranslate": {
+      "zh-Hans": [
+        "诡秘之主 小丑篇",
+        "诡秘之主 第一季"
+      ],
+      "zh-Hant": [
+        "詭秘之主 小丑篇"
+      ],
+      "en": [
+        "Lord of Mysteries"
+      ]
+    },
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "https://lomworld.com/",
+    "begin": "2025-06-27T16:00:00.000Z",
+    "broadcast": "",
+    "end": "2025-09-12T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "345824"
+      },
+      {
+        "site": "abema",
+        "id": "218-943",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "muse_hk",
+        "id": "PLuxqoToY7Uch8b3jmkevZbE8Sph7Viqmm",
+        "begin": "2025-06-28T02:00:06.000Z",
+        "broadcast": "R/2025-06-28T02:00:06.000Z/P7D"
       }
     ]
   }

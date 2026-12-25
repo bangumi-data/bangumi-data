@@ -121,6 +121,12 @@
       {
         "site": "anibt",
         "id": "502499"
+      },
+      {
+        "site": "netflix",
+        "id": "83185761",
+        "begin": "2026-12-24T00:00:00.000Z",
+        "broadcast": "R/2026-12-24T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -138,8 +144,8 @@
     "lang": "ja",
     "officialSite": "https://foolnight.com",
     "begin": "2026-11-25T16:00:00.000Z",
-    "broadcast": "",
-    "end": "",
+    "broadcast": "R/2026-11-25T16:00:00.000Z/P0D",
+    "end": "2026-11-25T16:00:00.000Z",
     "comment": "",
     "sites": [
       {
@@ -196,6 +202,59 @@
       {
         "site": "bangumi",
         "id": "448623"
+      },
+      {
+        "site": "danime",
+        "id": "29294",
+        "begin": "2026-11-19T16:00:00.000Z",
+        "broadcast": "R/2026-11-19T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0316456",
+        "begin": "2026-11-19T16:00:00.000Z",
+        "broadcast": "R/2026-11-19T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "abema",
+        "id": "54-130",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "prime",
+        "id": "B0HLDPZSJJ",
+        "begin": "",
+        "broadcast": ""
+      }
+    ]
+  },
+  {
+    "title": "メカザムライ",
+    "titleTranslate": {},
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "https://mechasamurai.com/",
+    "begin": "2026-11-20T12:00:00.000Z",
+    "broadcast": "",
+    "end": "",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "716617"
+      },
+      {
+        "site": "danime",
+        "id": "29527",
+        "begin": "2026-12-24T15:00:00.000Z",
+        "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "unext",
+        "id": "SID0331228",
+        "begin": "2026-12-24T15:00:00.000Z",
+        "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
       }
     ]
   }

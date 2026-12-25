@@ -100,7 +100,7 @@
   },
   "disneyplus": {
     "title": "Disney+",
-    "urlTemplate": "https://www.disneyplus.com/series/view/{{id}}"
+    "urlTemplate": "https://www.disneyplus.com/browse/entity-{{id}}"
   },
   "abema": {
     "title": "ABEMA",

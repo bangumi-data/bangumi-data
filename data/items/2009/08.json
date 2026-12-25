@@ -68,6 +68,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "精灵宝可梦：皮卡丘的闪亮闪亮大搜查"
+      ],
+      "en": [
+        "Pikachu's Great Sparkling Search!"
       ]
     },
     "type": "movie",
@@ -101,6 +104,12 @@
       {
         "site": "aniList",
         "id": "6555"
+      },
+      {
+        "site": "disneyplus",
+        "id": "06169159-864b-4d08-bb79-45fc84201aa1",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -422,6 +431,12 @@
       {
         "site": "abema",
         "id": "26-36",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "disneyplus",
+        "id": "83e26b3c-7c66-4649-aa62-04807a7b249f",
         "begin": "",
         "broadcast": ""
       }
