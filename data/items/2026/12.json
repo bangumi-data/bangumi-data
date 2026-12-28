@@ -58,6 +58,22 @@
       {
         "site": "tmdb",
         "id": "tv/46195/season/5/episode/15"
+      },
+      {
+        "site": "unext",
+        "id": "SID0331543",
+        "begin": "2026-12-31T13:00:00.000Z",
+        "broadcast": "R/2026-12-31T13:00:00.000Z/P7D"
+      },
+      {
+        "site": "danime",
+        "id": "29591",
+        "begin": "2026-12-31T13:00:00.000Z",
+        "broadcast": "R/2026-12-31T13:00:00.000Z/P7D"
+      },
+      {
+        "site": "anibt",
+        "id": "567936"
       }
     ]
   },
@@ -66,6 +82,12 @@
     "titleTranslate": {
       "zh-Hans": [
         "魂环"
+      ],
+      "zh-Hant": [
+        "魂環"
+      ],
+      "en": [
+        "Spirit Circle"
       ]
     },
     "type": "tv",
@@ -83,8 +105,8 @@
       {
         "site": "unext",
         "id": "SID0328188",
-        "begin": "",
-        "broadcast": ""
+        "begin": "2026-12-27T09:00:00.000Z",
+        "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
       },
       {
         "site": "nicovideo",
@@ -113,6 +135,36 @@
       {
         "site": "tmdb",
         "id": "tv/341099"
+      },
+      {
+        "site": "crunchyroll",
+        "id": "GT00384011",
+        "begin": "2026-12-27T09:00:00.000Z",
+        "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
+      },
+      {
+        "site": "prime",
+        "id": "B0HL8LL7B9",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "danime",
+        "id": "29446",
+        "begin": "2026-12-27T09:00:00.000Z",
+        "broadcast": "R/2026-12-27T09:00:00.000Z/P7D"
+      },
+      {
+        "site": "mikan",
+        "id": "4136"
+      },
+      {
+        "site": "anibt",
+        "id": "718694"
+      },
+      {
+        "site": "dmhy",
+        "id": "魂环|スピリットサークル"
       }
     ]
   },
@@ -159,6 +211,14 @@
       {
         "site": "tmdb",
         "id": "tv/342075"
+      },
+      {
+        "site": "anibt",
+        "id": "524988"
+      },
+      {
+        "site": "dmhy",
+        "id": "迪士尼扭曲仙境|動畫版莽原之爪篇|アニメーション"
       }
     ]
   }

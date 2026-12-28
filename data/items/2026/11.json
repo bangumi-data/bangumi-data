@@ -45,6 +45,26 @@
         "id": "SID0323249",
         "begin": "2026-11-06T23:30:00.000Z",
         "broadcast": "R/2026-11-06T23:30:00.000Z/P7D"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/106301/season/9/episode/13"
+      },
+      {
+        "site": "mal",
+        "id": "63938"
+      },
+      {
+        "site": "aniList",
+        "id": "214536"
+      },
+      {
+        "site": "anidb",
+        "id": "20002"
+      },
+      {
+        "site": "dmhy",
+        "id": "卡片战斗先导者|カードファイト"
       }
     ]
   },
@@ -53,6 +73,9 @@
     "titleTranslate": {
       "zh-Hans": [
         "恶魔纹章"
+      ],
+      "en": [
+        "Devils' Crest"
       ]
     },
     "type": "web",
@@ -92,6 +115,14 @@
       {
         "site": "anibt",
         "id": "612608"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/328010"
+      },
+      {
+        "site": "dmhy",
+        "id": "恶魔纹章|デモンズ・クレスト"
       }
     ]
   },
@@ -127,6 +158,22 @@
         "id": "83185761",
         "begin": "2026-12-24T00:00:00.000Z",
         "broadcast": "R/2026-12-24T00:00:00.000Z/P7D"
+      },
+      {
+        "site": "tmdb",
+        "id": "movie/1313587"
+      },
+      {
+        "site": "mal",
+        "id": "59217"
+      },
+      {
+        "site": "aniList",
+        "id": "178972"
+      },
+      {
+        "site": "anidb",
+        "id": "18734"
       }
     ]
   },
@@ -181,6 +228,10 @@
       {
         "site": "mikan",
         "id": "4132"
+      },
+      {
+        "site": "dmhy",
+        "id": "愚者之夜|フールナイト"
       }
     ]
   },
@@ -226,6 +277,10 @@
         "id": "B0HLDPZSJJ",
         "begin": "",
         "broadcast": ""
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/213421/season/2"
       }
     ]
   },
@@ -255,6 +310,12 @@
         "id": "SID0331228",
         "begin": "2026-12-24T15:00:00.000Z",
         "broadcast": "R/2026-12-24T15:00:00.000Z/P7D"
+      },
+      {
+        "site": "prime",
+        "id": "B0HPQ9SHGK",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   }

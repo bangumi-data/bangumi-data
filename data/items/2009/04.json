@@ -768,18 +768,6 @@
         "broadcast": "R/2024-08-01T03:00:00.000Z/P7D"
       },
       {
-        "site": "gamer_hk",
-        "id": "25807",
-        "begin": "2025-08-20T04:00:00.000Z",
-        "broadcast": "R/2025-08-20T04:00:00.000Z/P7D"
-      },
-      {
-        "site": "gamer",
-        "id": "25807",
-        "begin": "2025-08-20T04:00:00.000Z",
-        "broadcast": "R/2025-08-20T04:00:00.000Z/P7D"
-      },
-      {
         "site": "tmdb",
         "id": "tv/56355/season/2"
       },
@@ -1156,6 +1144,12 @@
       {
         "site": "acgnx",
         "id": "K-ON"
+      },
+      {
+        "site": "prime",
+        "id": "B0HTTQP141",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },

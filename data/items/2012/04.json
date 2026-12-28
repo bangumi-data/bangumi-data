@@ -216,13 +216,6 @@
         "broadcast": "R/2013-10-04T01:00:00.000Z/P7D"
       },
       {
-        "site": "muse_tw",
-        "id": "PLDBpnrXSwLtQ",
-        "begin": "2026-09-29T13:30:07.000Z",
-        "broadcast": "R/2026-09-29T13:30:07.000Z/P7D",
-        "comment": "國語: PL12UaAf_xzfr1Ar5QVsVERWSO5Xh-n1CM"
-      },
-      {
         "site": "tmdb",
         "id": "tv/43167"
       },
@@ -3082,10 +3075,16 @@
         "broadcast": "R/2026-06-30T15:00:00.000Z/P7D"
       },
       {
-        "site": "netflix",
-        "id": "80243208",
-        "begin": "",
-        "broadcast": ""
+        "site": "mal",
+        "id": "12499"
+      },
+      {
+        "site": "aniList",
+        "id": "12499"
+      },
+      {
+        "site": "anidb",
+        "id": "8780"
       }
     ]
   },
