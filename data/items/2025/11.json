@@ -156,6 +156,10 @@
       {
         "site": "anibt",
         "id": "442615"
+      },
+      {
+        "site": "mikan",
+        "id": "3892"
       }
     ]
   },
@@ -257,6 +261,87 @@
         "id": "SID0307339",
         "begin": "2026-06-24T03:00:00.000Z",
         "broadcast": "R/2026-06-24T03:00:00.000Z/P7D"
+      },
+      {
+        "site": "mal",
+        "id": "61736"
+      },
+      {
+        "site": "aniList",
+        "id": "193294"
+      },
+      {
+        "site": "anidb",
+        "id": "19344"
+      },
+      {
+        "site": "tmdb",
+        "id": "movie/1484833"
+      }
+    ]
+  },
+  {
+    "title": "あたしンちNEXT(6話～10話)",
+    "titleTranslate": {
+      "zh-Hans": [
+        "我们这一家NEXT 6话〜10话"
+      ]
+    },
+    "type": "web",
+    "lang": "ja",
+    "officialSite": "https://atashinchi-next.com/",
+    "begin": "2025-11-20T09:30:00.000Z",
+    "broadcast": "R/2025-11-20T09:30:00.000Z/P1M",
+    "end": "2026-03-20T09:30:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "741275"
+      },
+      {
+        "site": "abema",
+        "id": "35-57",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "unext",
+        "id": "SID0104458",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "danime",
+        "id": "27422",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "prime",
+        "id": "B0D57HF2PF",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "mal",
+        "id": "63013"
+      },
+      {
+        "site": "anidb",
+        "id": "19895"
+      },
+      {
+        "site": "aniList",
+        "id": "203146"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/255083/season/1/episode/6"
+      },
+      {
+        "site": "anibt",
+        "id": "741275"
       }
     ]
   }

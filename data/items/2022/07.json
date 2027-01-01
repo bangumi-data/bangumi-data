@@ -1321,12 +1321,6 @@
         "broadcast": "R/2023-10-31T15:00:00.000Z/P7D"
       },
       {
-        "site": "muse_tw",
-        "id": "PL12UaAf_xzfpYflOxUwzNBw__AJWoH3j3",
-        "begin": "",
-        "broadcast": ""
-      },
-      {
         "site": "prime",
         "id": "B0HLCFG679",
         "begin": "",
@@ -2490,12 +2484,6 @@
       {
         "site": "acgnx",
         "id": "Lycoris"
-      },
-      {
-        "site": "netflix",
-        "id": "81620000",
-        "begin": "2024-11-18T00:00:00.000Z",
-        "broadcast": "R/2024-11-18T00:00:00.000Z/P7D"
       }
     ]
   },
@@ -5131,18 +5119,6 @@
         "id": "392661"
       },
       {
-        "site": "unext",
-        "id": "SID0069691",
-        "begin": "2022-07-22T08:00:00.000Z",
-        "broadcast": "R/2022-07-22T08:00:00.000Z/P7D"
-      },
-      {
-        "site": "nicovideo",
-        "id": "ObeyMe_2",
-        "begin": "",
-        "broadcast": ""
-      },
-      {
         "site": "danime",
         "id": "25663",
         "begin": "2022-07-22T08:00:00.000Z",
@@ -5675,6 +5651,14 @@
       {
         "site": "tmdb",
         "id": "tv/64196/season/0/episode/43"
+      },
+      {
+        "site": "mal",
+        "id": "48897"
+      },
+      {
+        "site": "aniList",
+        "id": "151898"
       }
     ]
   }

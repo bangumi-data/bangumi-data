@@ -6836,7 +6836,7 @@
       },
       {
         "site": "dmhy",
-        "id": "坂本日常"
+        "id": "坂本日常|SAKAMOTO"
       },
       {
         "site": "disneyplus",
@@ -7820,6 +7820,102 @@
       {
         "site": "anibt",
         "id": "561787"
+      }
+    ]
+  },
+  {
+    "title": "ちいかわ 第2期",
+    "titleTranslate": {
+      "zh-Hans": [
+        "吉伊卡哇 第2期",
+        "吉伊卡哇 新系列"
+      ],
+      "zh-Hant": [
+        "吉伊卡哇 第2期",
+        "Chiikawa 第2期"
+      ]
+    },
+    "type": "tv",
+    "lang": "ja",
+    "officialSite": "https://www.anime-chiikawa.jp/info.html",
+    "begin": "2025-07-14T16:00:00.000Z",
+    "end": "2026-09-28T16:00:00.000Z",
+    "comment": "",
+    "sites": [
+      {
+        "site": "bangumi",
+        "id": "569138"
+      },
+      {
+        "site": "gamer",
+        "id": "155241",
+        "begin": "2025-07-14T16:00:00.000Z",
+        "broadcast": "R/2025-07-14T16:00:00.000Z/P7D",
+        "comment": "#241~362, 第四季 (#363~): 154943"
+      },
+      {
+        "site": "abema",
+        "id": "19-181",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "unext",
+        "id": "SID0066847",
+        "begin": "2025-07-14T16:00:00.000Z",
+        "broadcast": "R/2025-07-14T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "mikan",
+        "id": "3288"
+      },
+      {
+        "site": "danime",
+        "id": "27692",
+        "begin": "2025-07-14T16:00:00.000Z",
+        "broadcast": "R/2025-07-14T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "viu",
+        "id": "2675180",
+        "begin": "2025-07-14T16:00:00.000Z",
+        "broadcast": "R/2025-07-14T16:00:00.000Z/P7D"
+      },
+      {
+        "site": "disneyplus",
+        "id": "abd41a88-5495-49fb-9933-62c13d90e1d6",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "prime",
+        "id": "B0DD825MN9",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/194916/season/1/episode/258"
+      },
+      {
+        "site": "mal",
+        "id": "50250"
+      },
+      {
+        "site": "anidb",
+        "id": "16943"
+      },
+      {
+        "site": "aniList",
+        "id": "140842"
+      },
+      {
+        "site": "acgnx",
+        "id": "Chiikawa"
+      },
+      {
+        "site": "dmhy",
+        "id": "Chiikawa"
       }
     ]
   }

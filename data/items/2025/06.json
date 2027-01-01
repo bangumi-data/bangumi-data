@@ -310,6 +310,12 @@
         "id": "SID0320245",
         "begin": "2026-10-01T03:00:00.000Z",
         "broadcast": "R/2026-10-01T03:00:00.000Z/P7D"
+      },
+      {
+        "site": "nicovideo",
+        "id": "kinpri_yec",
+        "begin": "",
+        "broadcast": ""
       }
     ]
   },
@@ -471,7 +477,8 @@
         "诡秘之主 第一季"
       ],
       "zh-Hant": [
-        "詭秘之主 小丑篇"
+        "詭秘之主 小丑篇",
+        "詭秘之主：小丑篇"
       ],
       "en": [
         "Lord of Mysteries"
@@ -500,6 +507,28 @@
         "id": "PLuxqoToY7Uch8b3jmkevZbE8Sph7Viqmm",
         "begin": "2025-06-28T02:00:06.000Z",
         "broadcast": "R/2025-06-28T02:00:06.000Z/P7D"
+      },
+      {
+        "site": "muse_tw",
+        "id": "PL12UaAf_xzfqZp6MGRC7A5h7SCOQxwoAU",
+        "begin": "",
+        "broadcast": ""
+      },
+      {
+        "site": "mal",
+        "id": "49818"
+      },
+      {
+        "site": "aniList",
+        "id": "137667"
+      },
+      {
+        "site": "anidb",
+        "id": "19357"
+      },
+      {
+        "site": "tmdb",
+        "id": "tv/232230"
       }
     ]
   }
